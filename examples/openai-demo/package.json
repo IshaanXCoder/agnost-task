@@ -1,0 +1,16 @@
+{
+  "name": "openai-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx index.ts"
+  },
+  "dependencies": {
+    "@agnost-task/openai": "*",
+    "openai": "^4.47.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.11.0"
+  }
+}

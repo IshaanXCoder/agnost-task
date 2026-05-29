@@ -1,0 +1,17 @@
+{
+  "name": "@agnost-task/mastra",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@mastra/core": "^1.0.0",
+    "@mastra/observability": "^1.0.0",
+    "@mastra/otel-bridge": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

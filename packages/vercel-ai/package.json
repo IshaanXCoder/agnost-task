@@ -1,0 +1,17 @@
+{
+  "name": "@agnost-task/vercel-ai",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@opentelemetry/api": "^1.8.0",
+    "@opentelemetry/sdk-node": "^0.51.1",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.51.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

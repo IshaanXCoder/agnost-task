@@ -1,0 +1,21 @@
+{
+  "name": "collector",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/server.js",
+  "scripts": {
+    "build:dashboard": "cd dashboard && npm run build",
+    "build": "npm run build:dashboard && tsc",
+    "dev": "npm run build:dashboard && tsx watch src/server.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "hono": "^4.4.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "tsx": "^4.11.0",
+    "typescript": "^5.4.5"
+  }
+}

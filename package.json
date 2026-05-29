@@ -1,0 +1,25 @@
+{
+  "name": "agnost-task",
+  "version": "1.0.0",
+  "description": "Integration layer and local collector for Agnost AI",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "workspaces": [
+    "packages/*",
+    "collector",
+    "examples/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w collector && tsc -p packages/vercel-ai && tsc -p packages/openai && tsc -p packages/mastra",
+    "dev:collector": "npm run dev -w collector",
+    "dev:vercel": "npm run dev -w examples/vercel-ai-demo",
+    "dev:openai": "npm run dev -w examples/openai-demo",
+    "dev:mastra": "npm run dev -w examples/mastra-demo"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "@types/node": "^20.12.12"
+  }
+}
